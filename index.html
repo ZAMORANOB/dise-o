@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Universidad Privada Domingo Savio</title>
+  <style>
+    /* --- ESTILO GENERAL --- */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1350&q=80') no-repeat center center fixed;
+      background-size: cover;
+      scroll-behavior: smooth;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.4);
+      z-index: -1;
+    }
+
+    header {
+      background-color: rgba(255, 255, 255, 0.85);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px;
+    }
+
+    header h1 {
+      color: #003366;
+      margin: 0;
+    }
+
+    .profile-pic {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid #003366;
+    }
+
+    nav {
+      text-align: center;
+      margin: 20px 0;
+    }
+
+    nav a {
+      background-color: #4da8da;
+      color: white;
+      text-decoration: none;
+      padding: 10px 20px;
+      margin: 5px;
+      border-radius: 5px;
+      display: inline-block;
+      transition: background-color 0.3s;
+    }
+
+    nav a:hover {
+      background-color: #3388aa;
+    }
+
+    .main-container {
+      display: flex;
+      justify-content: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      gap: 30px;
+      padding: 20px;
+    }
+
+    .left-column {
+      flex: 2;
+      background-color: rgba(255, 255, 255, 0.9);
+      border-radius: 10px;
+      padding: 20px;
+    }
+
+    .box {
+      background-color: #e0f7fa;
+      border: 1px solid #76c7c0;
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 30px;
+    }
+
+    .box h2 {
+      color: #005f99;
+      margin-top: 0;
+    }
+
+    .box p {
+      text-align: justify;
+    }
+
+    ul {
+      margin-left: 20px;
+    }
+
+    .box:target {
+      border: 2px solid #003366;
+      background-color: #d9f2f7;
+    }
+
+    .right-column {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .right-column img,
+    .right-column iframe {
+      width: 100%;
+      max-width: 560px;
+      height: 315px;
+      border-radius: 10px;
+      border: 2px solid white;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+      transition: transform 0.3s;
+    }
+
+    .right-column img:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      color: #fff;
+      background-color: rgba(0, 51, 102, 0.7);
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ENCABEZADO -->
+  <header>
+    <div>
+      <h1>Bienvenidos a Todos</h1>
+      <p>Diseño Web 1 - Trabajo en clase</p>
+      <audio controls>
+        <source src="imagenes/MUSICA.mp3" type="audio/mpeg" />
+        Tu navegador no soporta la reproducción de audio.
+      </audio>
+    </div>
+    <img src="imagenes/Perfil.JPEG" alt="Foto de perfil" class="profile-pic" />
+  </header>
+
+  <!-- MENÚ DE NAVEGACIÓN -->
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#contenido">Contenido</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <div class="main-container">
+    <!-- IZQUIERDA -->
+    <div class="left-column">
+      <div id="inicio" class="box">
+        <h2>Inicio</h2>
+        <p>Esta página ha sido creada como parte de la materia de Diseño Web 1. Aquí aprenderás los fundamentos básicos para crear una página funcional usando HTML y CSS.</p>
+        <p>HTML nos permite estructurar el contenido, mientras que CSS nos ayuda a mejorar la apariencia visual de los elementos.</p>
+      </div>
+
+      <div id="contenido" class="box">
+        <h2>Contenido</h2>
+        <p>Ahora aprenderás los principales elementos que se usan en la creación de una página:</p>
+        <ul>
+          <li>&lt;h1&gt; a &lt;h6&gt; – Títulos</li>
+          <li>&lt;p&gt; – Párrafos</li>
+          <li>&lt;img&gt; – Imágenes</li>
+          <li>&lt;a&gt; – Enlaces</li>
+          <li>&lt;ul&gt;, &lt;ol&gt;, &lt;li&gt; – Listas</li>
+        </ul>
+      </div>
+
+      <div id="contacto" class="box">
+        <h2>Contacto</h2>
+        <p>Para dudas o consultas:</p>
+        <p><strong>Nombre:</strong> Sebastian Zamorano Blanco</p>
+        <p><strong>Email:</strong> szamoranoblanco@gmail.com</p>
+        <p><strong>Teléfono:</strong> +591 71669079</p>
+      </div>
+    </div>
+
+    <!-- DERECHA -->
+    <div class="right-column">
+      <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=500&q=80" alt="Ciudad moderna" />
+
+      <!-- Video de YouTube -->
+      <iframe
+        src="https://www.youtube.com/embed/wNmgAk1adq4"
+        title="Video Universidad Domingo Savio Trinidad"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+      ></iframe>
+
+      <img src="https://ricaldy.home.blog/wp-content/uploads/2019/01/gif28129.gif" alt="Oficina moderna" />
+    </div>
+  </div>
+
+  <!-- PIE DE PÁGINA -->
+  <footer>
+    2025 Diseño Web 1 | Cuarto Semestre
+  </footer>
+
+</body>
+</html>
